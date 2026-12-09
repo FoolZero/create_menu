@@ -1,0 +1,31 @@
+item, name, url
+Documenten, LSP Sharepoint, https://dxcportal.sharepoint.com/sites/vzvzlsp/Shared%20Documents/Forms/AllItems.aspx
+Documenten, Universal ID DXC, https://idm.dxc.com/
+Documenten, UZI Passen, https://acceptatie.services.zorgcsp.nl/zoeken/UitgegevenUzipassen.aspx
+Documenten, LSP Test Team activiteiten planner, https://dxcportal.sharepoint.com/:x:/r/sites/vzvzlsp/Shared%20Documents/24%20Test%20Team/Algemeen/Overzichten/project_voortgang_testteam.xlsx?d=wed1a5d85882b49bd8cd879936ae33087&csf=1&e=fs5K6i
+Documenten, CMDB VM's, https://dxcportal.sharepoint.com/:x:/r/sites/vzvzlsp/Shared%20Documents/04%20Operations/Config%20Man/LSP%20IaaS%20Managed%20VMs%20and%20Resources%20Overview.xlsx?d=w96977b4137d6425ea5eb5c3d5044f0a1&csf=1&e=WbUCM4
+Documenten, LSP UZI Testpassen, https://dxcportal.sharepoint.com/:x:/r/sites/vzvzlsp/Shared%20Documents/24%20Test%20Team/Algemeen/Overzichten/UZI_Passen.xlsx?d=w67ef133c67fa433082b5e72d22d900b7&csf=1&e=mdTis8
+Documenten, ELS/Kibana, https://09bd91bbfc014698acc7845abc700e0f.europe-west1.gcp.cloud.es.io:9243/
+VZVZ, AORTA 8030, https://www.vzvz.nl/ict-dienstverleners/aorta-standaardisatie/aorta-documentatie
+VZVZ, AORTA 8030, https://www.vzvz.nl/ict-dienstverleners/aorta-standaardisatie/aorta-documentatie/infrastructuur-aorta-v8030-0
+VZVZ, Signing SOAP, https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.5.0/security/web-services/dfhws_soapmsg_signed.html
+VZVZ, UZI Passen, https://www.uziregister.nl/servercertificaat/softwareleveranciers/testpas-en-servercertificaat
+VZVZ, HL7 FHIR, https://www.hl7.org/fhir/
+VZVZ, AORTA on Mitz (publieke site), https://aorta-on-mitz.scrollhelp.site/
+DXC, Condeco, https://dxc.condecosoftware.com/EnterpriseLite/#/app/dashboard
+DXC, Concur, https://expenses.dxc.com
+DXC, Learning, http://learning.dxc.com/
+DXC, License Manager, https://license-manager.dxc.ai/
+DXC, DXC Service Now, https://csc.service-now.com/sp/?id=sc_landing
+MicroSoft, MicroSoft Account, https://portal.office.com/account/?ref=MeControl#home
+MicroSoft, MicroSoft Azure, https://portal.azure.com/
+CrossCheck, CrossCheck helpdesk, https://helpdesk.crosschecknet.com/hc/nl
+CrossCheck, SOAPSonar Enterprise Edition, http://www.crosschecknet.com/downloadfile/?f=SSEE-9.0.1.exe
+CrossCheck, CloudPort Enterprise Edition, https://www.crosschecknet.com/downloadfile/?f=SMEE-7.0.1.exe
+CrossCheck, CloudPort Runtime Player, http://www.crosschecknet.com/downloadfile/?f=CloudPortRuntimePlayer-7.0.1.exe
+CrossCheck, Release Notes SOAP Sonar, http://www.crosschecknet.com/doc/releasenotesss/
+CrossCheck, Release Notes CloudPort, http://www.crosschecknet.com/doc/releasenotescp/
+CrossCheck, System requirements, https://helpdesk.crosschecknet.com/hc/en-us/articles/360024909951
+Security, VIP, https://mfa.ssp.csc.com/vipssp/
+Algemeen, Slack, https://app.slack.com/client/TK1FE7SDC/G0147AK89PF
+Algemeen, Draw, https://draw.io
